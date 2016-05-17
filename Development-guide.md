@@ -5,6 +5,7 @@ The branch `stable` is for code ready to be used by users. Only merge code into 
 
 ## Releases
 In order to draft a new release:
+
 1. Modify `setup.py` to contain the new version number. Version number scheme is `x.y.z`, with `z` incrementing for bugfix releases and `y` incrementing for feature releases. `x` should only change for big changes.
 2. Commit this change as well.
 3. Merge `master` into `stable` while using the parameter `--no-ff` ("Don't create fast-forward merges.")
