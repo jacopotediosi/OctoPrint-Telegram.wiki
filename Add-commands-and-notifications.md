@@ -7,7 +7,7 @@
  	telegramMsgDict {  }
 	
  		telegramMsgDict contains the Message Settings. For each message there is a object as follows:
- 		<MessageName>: {'text': <MessageText>, 'image': <Boolean> [,'no_setting':<Boolean>, 'bind_msg': <BindMessageName>]}
+ 		<MessageName>: {'text': <MessageText>, 'image': <Boolean>, 'markup': <markupStr> [,'no_setting':<Boolean>, 'bind_msg': <BindMessageName>]}
 		
  		- MessageName: 	The name of the Message. You can hook on octoprint events by choosing the name 
  						of the event you want to handle. You can find a list of events here:
@@ -18,6 +18,13 @@
  									See _sendNotification() below for more details
 
  		- 'image': <Boolean>: 	if this is true a snapshot will be send with the message	
+
+        - 'markup': <markupStr>: This setting determines if markup is used in message text. 
+                                 Set markup string to one of the following:
+                                  - 'HTML' for using html markup
+                                  - 'Markdown' to use markdown markup
+                                  - 'off' when no markup is used
+                                  Everything else than 'HTML' or 'Markdown' is interpreted as 'off'
 		
 		Optional:
 
@@ -60,7 +67,8 @@
 			  even if your message is not bound, call it. so if you ever change it in 
 			  telegramMsgDict you won't forget. Also it will setup z-info for message parsing
 
-			- at the end of the you have to call _sendNotification with the shown arguments to start parsing and sending of the message
+			- at the end of the function you have to call _sendNotification with the shown arguments
+                          to start parsing and sending of the message
 
 
 
@@ -92,7 +100,7 @@
 
  	The commandDict holds the command objects which define the known commands. 
  	Each object looks like the following:
- 	<commandName>: { 'cmd': <commandHandle> [, 'bind_none': <Boolean>, 'bind_cmd': <bindCmdName>]}
+ 	<commandName>: { 'cmd': <commandHandle> [, 'id': <Integer> 'bind_none': <Boolean>, 'bind_cmd': <bindCmdName>]}
 
  		- <commandName>: The name of the command corresponds to the message text received.
  						 If you use emojis in commands, than you ALWAYS have to define
@@ -104,6 +112,9 @@
  		- 'cmd': <commandHandle>: Here you have to point to the message handle method
 
  		Optional:
+
+        - 'id': <Integer>: This id is needed if there is a translation for this command (gettext("...")). 
+                           It will be used to update user commands wich depend on commandname. 
 
  		- 'bind_none': <Boolean>: Sets the authorization for the command ALWAYS TRUE for EVERY user/group.
  								  So if accept_commands is activated for a user/group he is automatically 
