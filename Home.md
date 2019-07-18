@@ -1,5 +1,6 @@
 Welcome to the OctoPrint-Telegram wiki!
 
-[development](Development guide)
+### Links
 
-[add cmd/notification](Add commands and notifications)
+[Development guide](development)
+[Add commands and notifications](add-commands-and-notifications)
