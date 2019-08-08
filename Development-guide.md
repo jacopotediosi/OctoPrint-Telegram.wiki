@@ -11,5 +11,5 @@ In order to draft a new release:
 3. Merge `master` into `stable` while using the parameter `--no-ff` ("Don't create fast-forward merges.")
 4. Create a tag containing the new version.
 5. Push everything to github. If you're using the command line git client, you might have to push with `--tags` again to also push the created tag.
-6. At github, create a new release (Tab "Code", then above the file listing). Choose the newly created tag, enter the version as "Release title" as well (nothing more or less, just the version number), and enter a meaningful description (what has changed, etc.).
+6. At github, create a new release (Tab "Code", then above the file listing). Choose the newly created tag, enter the version as "Release title" as well (nothing more or less, just the version number), and enter a meaningful description (what has changed, etc.). Create a ZIP file containing all the code and stuff (be careful to NOT include your .git folder) named release.zip and attach it to the release.
 7. "Publish release". That's all.
