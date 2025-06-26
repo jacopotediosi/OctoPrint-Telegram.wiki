@@ -1,6 +1,6 @@
 # Branches
 
-- The `master` branch must always reflect the **latest stable release**.
+- The `master` branch must always reflect the **latest plugin release**, excluding updates related to documentation or GitHub workflows / templates.
 - All new code and pull requests must target the `devel` branch.
 - Changes are developed and tested in `devel`, then merged into `master` during release.
 
