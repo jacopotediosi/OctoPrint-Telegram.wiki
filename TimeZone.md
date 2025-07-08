@@ -1,5 +1,7 @@
-if you have trouble with time zone even after configure the time zone on raspberry/PC
+If you experience issues with dates, you probably have the wrong timezone configured on your Raspberry Pi.  
 
-Please SSH into your octopi.local.
-Type "date" - you will probably get returned the wrong time (unset = set to London time).
-Type "sudo dpkg-reconfigure tzdata" and select your time zone.
+Follow the procedure below to fix it:
+
+1. Connect to your Raspberry Pi via SSH  
+2. Check with the `date` command if the reported time is incorrect  
+3. Type `sudo dpkg-reconfigure tzdata` and select your time zone
