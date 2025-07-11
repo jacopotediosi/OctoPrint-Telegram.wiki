@@ -1,3 +1,6 @@
+# Contribution guidelines
+:warning: Every contribution must comply with the [Contribution Guidelines](https://github.com/jacopotediosi/OctoPrint-Telegram/blob/master/CONTRIBUTING.md).
+
 # Branches
 
 - The `master` branch must always reflect the **latest plugin release**, excluding updates related to documentation or GitHub workflows / templates.
