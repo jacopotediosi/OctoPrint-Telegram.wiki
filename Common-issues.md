@@ -1,3 +1,5 @@
+# Timezone
+
 If you experience issues with dates, you probably have the wrong timezone configured on your Raspberry Pi.  
 
 Follow the procedure below to fix it:
