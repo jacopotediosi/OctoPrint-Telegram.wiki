@@ -1,5 +1,3 @@
-# Configuration
-
 Configuration is done via the Octoprint settings dialog. Note that only admin users will be able to change user or token settings.
 
 # General
@@ -23,7 +21,7 @@ Configuration is done via the Octoprint settings dialog. Note that only admin us
 
 	<img src="https://raw.githubusercontent.com/jacopotediosi/OctoPrint-Telegram/screenshots/set_general.png" alt="General settings" width="70%" align="center"/><br><br><br>
 
-### Users
+# Users
 
 There are users (private chat with single user) or groups you will see in the list of known chats. These settings are only accessible by admin users.
 
