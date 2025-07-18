@@ -102,31 +102,16 @@ By clicking the buttons labeled `3` and `4` in the screenshot above, you can con
 
 # Notification messages
 
-In this section you can configure the content of the notification messages.
+This tab allows you to configure the content and format of each notification message — including the text, formatting, and whether to attach webcam snapshots or videos.
 
-**The paragraph numbers below correspond to the numbers in the picture!**
+These messages are shared across all chats and are sent to any chat where the corresponding notification type is enabled (see the [Chats](#chats) section).
 
-1. These three buttons will open dialogs which provide you information about using markup, variables and emojis in the messages.
+<img width="700" alt="Notification messages tab" src="https://github.com/user-attachments/assets/94a4ee50-c71d-4b7a-a6e2-ddb3d4bca18d" />
 
-2. Enter the text you want to send when the specific event happens.
+Each notification message includes a description of the condition that triggers it.
 
-3. Choose if you want to send an image along with the notification message. (green = send image, yellow=no image)
+You can customize the message text using dynamic variables and emojis. The available options are shown in the pop-up dialogs opened by clicking the **Variables** and **Emojis** buttons.
 
-4. ~~With this option you select if the image and the text are send in one message or in two separated messages. Only available if you choose to send an image.~~ **NOT AVAILABLE ANYMORE**
-
-5. This buttons sets the markup options for the message text. Only available when no image will be send or if image will be send in a separate message.
-
-6. You can use variables in the messages :
-   * `{file}`, `{path}` (only usable while printing) - The currently printing file, with or without path information.
-   * `{z}` (only for height change events) - The current z value.
-   * `{percent}` (only useful for height change notifications) - The current percentage of the print progress.
-   * `{time_done}`, `{time_left}`, `{time_finish}` (only useful for height change events) - Time done / left in the print and ETA.
-   * `{bed_temp}`, `{e1_temp}`, `{e2_temp}` - Temperatures of bed, extruder 1 and extruder 2.
-   * `{bed_target}`, `{e1_target}`, `{e2_target}` - Target temperatures of bed, extruder 1 and extruder 2.
-   * `{currentLayer}`, `{totalLayer}` - the current and total layers number (need the plugin [DisplayLayerProgress](https://github.com/OllisGit/OctoPrint-DisplayLayerProgress))
-   * You are also able to access the current printer state data. See [here](./dev_utils/datastructures/octoprint/_printer.get_current_data.py) for datastructure of this data. The base variable is `{status}`.
-	```
-	Example: {status[progress][filepos]} - will insert the actual position in the printed file.
-	```
-
-	<img src="https://raw.githubusercontent.com/jacopotediosi/OctoPrint-Telegram/screenshots/set_messages.png" alt="Optional bot settings" width="70%" align="center"/>
+For each message, you can configure the following options using toggle switches:
+- **Send camera photos** and **Send camera gifs**: whether to attach snapshots and videos from all configured webcams.
+- **Send silently**: whether to send the message in silent mode (without triggering a notification sound).
