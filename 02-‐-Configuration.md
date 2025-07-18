@@ -55,7 +55,7 @@ If you're editing a **user** chat, the following dialog will appear:
 
 <img alt="Edit user chat" src="https://github.com/user-attachments/assets/46615671-db7a-41a0-9b59-dae13ead7e3a" />
 
-- The two checkboxes allow you to enable command usage and notifications for the user.  
+- The two **Allow to send commands** and **Send notifications** checkboxes allow you to enable command usage and notifications for the user.  
   To define **which** specific commands the user can send and **which** notifications they will receive, use the buttons labeled `3` and `4` in the user’s row in the table above.
 
 ***
