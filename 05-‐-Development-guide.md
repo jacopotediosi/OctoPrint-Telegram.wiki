@@ -11,7 +11,7 @@
 
 To publish a new release:
 
-1. Update `setup.py` with the new version number.  
+1. Update `pyproject.toml` with the new version number.  
    Use the format `x.y.z`, where:
    - `z` = bugfix release
    - `y` = feature release
