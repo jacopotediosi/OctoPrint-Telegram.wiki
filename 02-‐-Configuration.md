@@ -35,7 +35,7 @@ The following points are numbered according to the labels in the screenshots:
 
 7. **Enable GIFs**: check this box to enable GIF generation. GIFs are only generated for notification events where they are explicitly enabled in the [Notification messages](#notification-messages) tab — this setting acts as a global switch. Enable it only if your OctoPrint server is sufficiently powerful (e.g., a Raspberry Pi 4B+ is suitable), as GIF generation may impact performance on lower-end systems.
 
-8. **Pre / Post image actions**: here you can define actions (G-code or system commands) to be executed **before and after** capturing webcam snapshots. This is useful, for example, to run a script that turns on LEDs before taking a picture.
+8. **Pre / Post image actions**: here you can define actions (G-code or system commands) to be executed before and after capturing webcam snapshots. This is useful, for example, to run a script that turns on LEDs before taking a picture.
 
 # Chats
 
