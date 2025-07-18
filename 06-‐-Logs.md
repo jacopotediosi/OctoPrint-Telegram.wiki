@@ -11,6 +11,7 @@ You can find them under *OctoPrint Settings → Logging → plugin_telegram.log*
 If possible, to ensure the logs are as detailed as possible, please enable the DEBUG level for the `octoprint.plugins.telegram` logger under *OctoPrint Settings → Logging → Logging Levels*, then reproduce the issue after saving the settings.
 
 The video below shows the procedure:
+
 ![Set Logging Level to DEBUG](https://github.com/user-attachments/assets/fa2a2816-672f-4b75-89e3-60845e6f313d)
 
 Remember to remove the custom logging level setting after attaching the logs to the issue.
