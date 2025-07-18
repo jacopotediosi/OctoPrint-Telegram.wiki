@@ -17,9 +17,9 @@ The username **must** end with `bot`. For privacy, it's recommended to choose a 
 
 1. Install the plugin by searching for **Telegram Notifications** in the bundled [Plugin Manager](https://github.com/foosel/OctoPrint/wiki/Plugin:-Plugin-Manager), or manually using the following URL:
 
-```
-https://github.com/jacopotediosi/OctoPrint-Telegram/archive/master.zip
-```
+   ```
+   https://github.com/jacopotediosi/OctoPrint-Telegram/archive/master.zip
+   ```
 
 2. Restart OctoPrint when prompted after the installation is complete.
 
@@ -32,6 +32,19 @@ https://github.com/jacopotediosi/OctoPrint-Telegram/archive/master.zip
 <img width="700" alt="Setup Wizard" src="https://github.com/user-attachments/assets/b44dd035-6835-492f-91c9-b057f1b86960" />
 
 # Additional requirements
+
+Some plugin features require additional dependencies to be installed separately. The **Setup Wizard** includes built-in checkers for some of these requirements, helping you verify if they are correctly installed.
+
+<img width="700" alt="Requirements checkers in Setup Wizard" src="https://github.com/user-attachments/assets/b2cd08dd-74e1-4fca-a1e0-8b77b1099bdb" />
+
+- **To enable GIF generation** (i.e., short videos from the webcam): you need to install the following system dependencies: `ffmpeg` and `cpulimit` (or `limitcpu` depending on your distro). If you're running OctoPrint on a Raspberry Pi or any Debian-based OS, you can install them via SSH using:
+
+  ```bash
+  sudo apt install ffmpeg
+  sudo apt install cpulimit
+  # or, if cpulimit is unavailable:
+  sudo apt install limitcpu
+  ```
 
 
 # Configuration reminder
