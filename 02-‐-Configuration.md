@@ -33,11 +33,11 @@ The following points are numbered according to the labels in the screenshots:
 
 6. **Gifs generation prerequisites**: these status badges indicate whether the required software for GIF creation is installed. If they appear red, the dependencies are missing. Follow the instructions in the [Additional Requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#additional-requirements) section to install them.
 
-7. **Enable GIFs**: check this box to enable GIF generation. GIFs are only generated for notification events where they are explicitly enabled in the **"Notification Messages"** tab — this setting acts as a global switch. Enable it only if your OctoPrint server is sufficiently powerful (e.g., a Raspberry Pi 4B+ is suitable), as GIF generation may impact performance on lower-end systems.
+7. **Enable GIFs**: check this box to enable GIF generation. GIFs are only generated for notification events where they are explicitly enabled in the [Notification messages](#notification-messages) tab — this setting acts as a global switch. Enable it only if your OctoPrint server is sufficiently powerful (e.g., a Raspberry Pi 4B+ is suitable), as GIF generation may impact performance on lower-end systems.
 
 8. **Pre / Post image actions**: here you can define actions (G-code or system commands) to be executed **before and after** capturing webcam snapshots. This is useful, for example, to run a script that turns on LEDs before taking a picture.
 
-# Users
+# Chats
 
 There are users (private chat with single user) or groups you will see in the list of known chats. These settings are only accessible by admin users.
 
@@ -74,7 +74,7 @@ There are users (private chat with single user) or groups you will see in the li
 
 	<img src="https://raw.githubusercontent.com/jacopotediosi/OctoPrint-Telegram/screenshots/set_user.png" alt="User settings" width="70%" align="center"/><br><br><br>
 
-# Notifications
+# Notification messages
 
 In this section you can configure the content of the notification messages.
 
