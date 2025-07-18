@@ -1,4 +1,17 @@
-Configuration is done via the Octoprint settings dialog. Note that only admin users will be able to change user or token settings.
+Plugin settings can be accessed via **OctoPrint settings**, by clicking on **"Telegram"** in the sidebar. Please note that only **admin users** are allowed to modify certain sensitive settings.
+
+The plugin settings are organized into tabs. Each of the following sections in this wiki corresponds to one of those tabs.
+
+# Connection
+
+<img width="700" alt="Connection Tab" src="https://github.com/user-attachments/assets/c77c37b5-337d-4d4f-8a7b-a91bf1e857fc" />
+
+This tab allows you to set or change the **Telegram bot token** used by the plugin. Instructions on how to obtain a bot token can be found in the [Installation](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#creating-a-telegram-bot) section of this wiki.
+
+Paste your token into the **Telegram bot token** field (see point `3` in the screenshot above) and test it using the **Test above token** button (point `4` in the screenshot above).
+
+The configuration will only be applied once you click the **Save** button.
+
 
 # General
 
