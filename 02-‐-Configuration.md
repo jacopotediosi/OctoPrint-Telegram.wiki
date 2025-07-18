@@ -12,27 +12,30 @@ Paste your token into the **Telegram bot token** field (see point `3` in the scr
 
 The configuration will only be applied once you click the **Save** button.
 
+# General settings
 
-# General
+| | |
+|--------------|--------------|
+| <img alt="General settings 1" src="https://github.com/user-attachments/assets/4b6d6b82-2019-4791-99e1-7fa65f42e7d0" /> | <img alt="General settings 2" src="https://github.com/user-attachments/assets/06ae2355-b2b3-464b-b015-653b70f57737" /> |
 
-**The paragraph numbers below correspond to the numbers in the picture!**
+The following points are numbered according to the labels in the screenshots:
 
-1. Token: Enter your bot token here. You got this from @botfather, when you [created](#create-telegram-bot) your bot there. *(admin users only)*
+2. **Send notification every**: a status message will be sent whenever either the current Z value increases by the specified amount, or the given time has passed since the last notification.  
+   * Setting the height to `1.0mm` sends messages at z = 1.0, 2.0, 3.0 and so on.
+   * Setting the height to `1.0mm` with a layer height of 0.3 would send messages at z = 1.2, 2.4, 3.6 and so on.
+   * Setting the height or time to `0` disables that individual check. Setting **both** to `0` completely disables Z-change notifications during printing.
 
-2. After hitting 'Test this token', the current connection status will be shown and the bot is connected on success. *(admin users only)*
+3. **Delay for finished print notification**: sets a delay before sending the end-of-print message, allowing the print head to move out of the camera view.
 
-3. Send notification every: Whenever the current z value grows by this value (or more) or the given time has passed since the last notification, a message will be sent.
-   * Setting the height to 1.0mm would send messages at z=1.0, z=2.0, z=3.0 and so on.
-   * Having the height at 1.0mm with a layer height of 0.3 would send messages at z=1.2, z=2.4, z=3.6 and so on.
-   * Setting the time or height to `0` disables those checks. Setting both values to `0` completely disables automatic notifications while printing.
+4. **Enable emojis**: when disabled, messages sent by the bot will not include emojis.
 
-4. Set a delay to wait for print head moving out of camera view on end of print.
+5. **Message on a loop**: when enabled, the plugin will continuously poll the printer to retrieve print status, even for jobs started from the SD card. Enable this if you primarily print from SD, but be aware that functionality may be limited and some features might not work correctly.
 
-5. Choose if you want to send an image along with the "Not connected to a printer" message. (green = send image, yellow=no image)
+6. **Gifs generation prerequisites**: these status badges indicate whether the required software for GIF creation is installed. If they appear red, the dependencies are missing. Follow the instructions in the [Additional Requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#additional-requirements) section to install them.
 
-6. If send emojis is enabled, emojis will be send within messages. If disabled, all emojis in messages will be changed to empty strings.
+7. **Enable GIFs**: check this box to enable GIF generation. GIFs are only generated for notification events where they are explicitly enabled in the **"Notification Messages"** tab — this setting acts as a global switch. Enable it only if your OctoPrint server is sufficiently powerful (e.g., a Raspberry Pi 4B+ is suitable), as GIF generation may impact performance on lower-end systems.
 
-	<img src="https://raw.githubusercontent.com/jacopotediosi/OctoPrint-Telegram/screenshots/set_general.png" alt="General settings" width="70%" align="center"/><br><br><br>
+8. **Pre / Post image actions**: here you can define actions (G-code or system commands) to be executed **before and after** capturing webcam snapshots. This is useful, for example, to run a script that turns on LEDs before taking a picture.
 
 # Users
 
