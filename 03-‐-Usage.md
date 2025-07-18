@@ -1,5 +1,7 @@
 # Available commands
 
+Below are the commands that can be sent to the bot via Telegram:
+
 - **`/abort`** - Abort current print (confirmation required).
 
 - **`/con`** – Connect/disconnect the printer. Through a button menu, you can choose between auto connect, using defaults to connect, or manual connect (selecting port/baudrate/printer profile). You can also change the connection defaults and enable/disable auto connect.
@@ -45,3 +47,48 @@
 - **`/upload`** - You can simply send a G-code file or a ZIP file to the bot to save it in OctoPrint’s upload folder. If you send this command, the bot will tell you the same. In groups, make sure to attach the file as a reply to the bot message if [privacy mode](https://core.telegram.org/bots/features#privacy-mode) is enabled.
 
 - **`/user`** - Retrieves user or group information. This includes saved user/group data, allowed commands, and notifications enabled for the chat.
+
+# Notification messages
+
+Below are the events for which you can receive notification messages:
+
+- **`Alert`** – Triggered when OctoPrint sends the M300 G-code to sound the printer buzzer.
+
+- **`Connected`** – Triggered when OctoPrint connects to the printer.
+
+- **`Disconnected`** – Triggered when the printer disconnects from OctoPrint.
+
+- **`Error`** – Triggered in case of an unrecoverable error (e.g., thermal runaway or connection loss).
+
+- **`gCode_M600`** – Triggered when OctoPrint sends the M600 G-code (filament change) to the printer – only for prints started via OctoPrint.
+
+- **`Home`** – Triggered when OctoPrint sends the home command (G-code G28) to the printer.
+
+- **`MovieDone`** – Triggered when the timelapse movie is completed.
+
+- **`plugin_octolapse_movie_done`** – Triggered when the Octolapse plugin finishes rendering the movie.
+
+
+- **`plugin_pause_for_user_event_notify`** – Triggered when the printer requests user interaction, via 'echo:busy: paused for user' or '//action:paused' on the serial line.
+
+- **`PrintDone`** – Triggered when a print completes successfully.
+
+- **`PrinterShutdown`** – Triggered when OctoPrint shuts down.
+
+- **`PrinterStart`** – Triggered when OctoPrint starts.
+
+- **`PrintFailed`** – Triggered when a print fails.
+
+- **`PrintPaused`** – Triggered when a print is paused.
+
+- **`PrintResumed`** – Triggered when a print is resumed.
+
+- **`PrintStarted`** – Triggered when a print starts.
+
+- **`StatusNotPrinting`** – Triggered on user request when no print is running.
+
+- **`StatusPrinting`** – Triggered on user request when a print is running.
+
+- **`UserNotif`** – Triggered when the printer sends 'echo:UserNotif TEXT' over serial, e.g. from a G-code like 'M118 E1 UserNotif TEXT'.
+
+- **`ZChange`** – Triggered when the printer's Z-height changes (new layer).
