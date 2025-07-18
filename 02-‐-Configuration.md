@@ -4,15 +4,17 @@ The plugin settings are organized into tabs. Each of the following sections in t
 
 # Connection
 
-<img width="700" alt="Connection Tab" src="https://github.com/user-attachments/assets/c77c37b5-337d-4d4f-8a7b-a91bf1e857fc" />
-
 This tab allows you to set or change the **Telegram bot token** used by the plugin. Instructions on how to obtain a bot token can be found in the [Installation](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#creating-a-telegram-bot) section of this wiki.
+
+<img width="700" alt="Connection Tab" src="https://github.com/user-attachments/assets/c77c37b5-337d-4d4f-8a7b-a91bf1e857fc" />
 
 Paste your token into the **Telegram bot token** field (see point `3` in the screenshot above) and test it using the **Test above token** button (point `4` in the screenshot above).
 
 The configuration will only be applied once you click the **Save** button.
 
 # General settings
+
+This tab allows you to configure the general settings of the plugin.
 
 | | |
 |--------------|--------------|
@@ -39,40 +41,64 @@ The following points are numbered according to the labels in the screenshots:
 
 # Chats
 
-There are users (private chat with single user) or groups you will see in the list of known chats. These settings are only accessible by admin users.
+This tab allows you to configure per-chat settings.
 
-**The paragraph numbers below correspond to the numbers in the picture!**
+<img width="700" alt="Chats tab" src="https://github.com/user-attachments/assets/00c4abd2-09cf-4325-8db0-734858b653fd" />
 
-1. When clicking the *command* icon, a dialog with a list of checkboxes for every accepted command will open. Check a box to enable the user/group to use the command. When done, close the dialog. Don't forget to enable general command execution in `3.`
+Send a message to the bot in a private chat, or add it to a group. Then, click the **Refresh** button (label `1` in the screenshot above). A new row corresponding to the chat should appear in the "Known chats" table.
 
-2. By clicking on the *notification* icon, a dialog with a list of checkboxes for every known notification event will open. Checked notifications will be send to the user/group. When done, close the dialog. Don't forget to activate general notification in `3.`
+Next, click the pencil icon (label `2` in the screenshot above) in the chat’s row to configure whether that chat is allowed to receive notifications and use commands.
 
-3. **IMPORTANT**<br>**a)** By clicking the *pencil* icon, you are able to enable/disable commands and notifications for the user/group in general. This will not affect the settings you made in `1.` and `2.`. It's an easy way to quickly activate/deactivate a user/group without changing the settings. You will find the following options:
-	* For users:
-	  * *Allow to send commands*: This option will give the user the ability to send commands you defined in `1.`
-	* For groups:
-	  * *Allow user commands*: This will allow *known* users to send commands. Settings of the specific users will be used. No other users in the group are allowed to send commands.
-		```
-		Example: User A, B and C are in one group. Only user A and B are known by the bot.
-		User A has /print enabled and user B has not. Both have /status enabled.
-		So user A is allowed to send /print and /status while user B is only allowed to
-		send /status. User C is not allowed to send any command.
-		```
+***
 
-	  * *Allow to send commands*: When this option is enabled, all users in the group are allowed to send commands. Choose the allowed commands by setting up `1.` for the group. If *Allow user commands* is enabled, known users will have the ability to send commands activated for them but not for the group.
-		```
-		Example: 'Allow user commands' is enabled for the group. User A and B are in the group.
-		Only user A is known by the bot. User A has /print enabled and the group has not.
-		The group has /status enabled but user A not. So user A is allowed to send
-		/print (user rights) and /status (group rights) while user B is only allowed to send
-		/status. If 'Allow user commands' is disabled, also A will only be able to send /status.
-		```
-	* For both:
-	  * *Send notifications*: This will allow the bot to send the notifications you enabled in `2.` to the user/group.
+If you're editing a **user** chat, the following dialog will appear:
 
-	**b)** Click the *trash bin*, to delete the user. The user is only deleted if you hit 'Save' on settings dialog.
+<img alt="Edit user chat" src="https://github.com/user-attachments/assets/46615671-db7a-41a0-9b59-dae13ead7e3a" />
 
-	<img src="https://raw.githubusercontent.com/jacopotediosi/OctoPrint-Telegram/screenshots/set_user.png" alt="User settings" width="70%" align="center"/><br><br><br>
+- The two checkboxes allow you to enable command usage and notifications for the user.  
+  To define **which** specific commands the user can send and **which** notifications they will receive, use the buttons labeled `3` and `4` in the user’s row in the table above.
+
+***
+
+If you're editing a **group** chat, the following dialog will appear:
+
+<img alt="Edit group chat" src="https://github.com/user-attachments/assets/c950a5c3-aeeb-4217-9539-63b60eaad34b" />
+
+- The **Allow individual user command permissions** checkbox lets users in the group use commands they are individually allowed to execute.
+  ```
+  Example:
+  Users A and B are in the same group.
+  User A has /print enabled, user B does not. Both have /status enabled.
+  → User A can send /print and /status, while user B can only send /status.
+  ```
+
+- The **Allow all group members to send enabled commands** checkbox allows any group member to use commands that are enabled globally for the group.  
+  These global commands can be configured by clicking the button labeled `4` in the group’s row.
+
+- The **Allow all group members to send enabled commands** checkbox allows any user in the group to use the commands that are globally enabled for the group. These commands can be configured by clicking the button labeled `4` on the group’s row in the table.
+  If **Allow individual user command permissions** is also enabled, users will be able to use both the commands enabled for the group and those individually enabled for them.
+  ```
+  Example:
+  "Allow individual user command permissions" is enabled for the group. Users A and B are in the group.
+  User A has /print enabled individually, but the group does not. The group has /status enabled, but user A does not.
+  User B has no individually allowed commands.
+
+  → User A can send /print (individual rights) and /status (group rights).
+  → User B can only send /status (group rights).
+
+  If "Allow individual user command permissions" is disabled, both users will be restricted to /status only (group rights).
+  ```
+
+- The **Send notifications** checkbox enables the reception of notifications in the group chat.  
+  The specific types of notifications to send can be configured by clicking the button labeled `3` in the group’s row.
+
+***
+
+By clicking the buttons labeled `3` and `4` in the screenshot above, you can configure which specific notifications and commands are enabled for the selected chat:
+
+| | |
+|--------------|--------------|
+| <img alt="Edit commands" src="https://github.com/user-attachments/assets/f32bdcda-2806-4f49-bf0f-43fadc5b2138" /> | <img alt="Edit notifications" src="https://github.com/user-attachments/assets/fc21f12d-0967-44e6-b181-e758fda3f335" /> |
 
 # Notification messages
 
