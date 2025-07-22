@@ -37,7 +37,7 @@ Some plugin features require additional dependencies to be installed separately.
 
 <img width="700" alt="Requirements checkers in Setup Wizard" src="https://github.com/user-attachments/assets/b2cd08dd-74e1-4fca-a1e0-8b77b1099bdb" />
 
-- **To enable GIF generation** (i.e., short videos from the webcam): you need to install the following system dependencies: `ffmpeg` and `cpulimit` (or `limitcpu` depending on your distro). If you're running OctoPrint on a Raspberry Pi or any Debian-based OS, you can install them via SSH using:
+- **To enable GIF generation** (i.e., short videos from the webcam): you need to install the following system dependencies: `ffmpeg` and `cpulimit` (or `limitcpu`, depending on your distro). If you're running OctoPrint on a Raspberry Pi or any Debian-based OS, you can install them via SSH using:
 
   ```bash
   sudo apt install ffmpeg
@@ -45,6 +45,8 @@ Some plugin features require additional dependencies to be installed separately.
   # or, if cpulimit is unavailable:
   sudo apt install limitcpu
   ```
+
+If `cpulimit`/`limitcpu` are not available for your operating system (e.g., on Windows), you can disable their usage by checking the "Don't use cpulimit/limitcpu" option in the plugin settings after completing the setup wizard.
 
 
 # Configuration reminder
