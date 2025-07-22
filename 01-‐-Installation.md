@@ -48,6 +48,8 @@ Some plugin features require additional dependencies to be installed separately.
 
 If `cpulimit`/`limitcpu` are not available for your operating system (e.g., on Windows), you can disable their usage by checking the "Don't use cpulimit/limitcpu" option in the plugin settings after completing the setup wizard.
 
+Please note that the FFmpeg path can be modified, after completing the setup wizard, in OctoPrint Settings → Webcam & Timelapse → Timelapse Recordings → Path to FFMPEG.
+
 
 # Configuration reminder
 
