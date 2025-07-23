@@ -6,13 +6,13 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/con`** – Connect/disconnect the printer. Through a button menu, you can choose between auto connect, using defaults to connect, or manual connect (selecting port/baudrate/printer profile). You can also change the connection defaults and enable/disable auto connect.
 
-- **`/ctrl`** – Trigger the controls defined in OctoPrint. Only plain controls (without input or output) will be available. If a confirmation is defined for the control, it will be shown before execution. See the [OctoPrint documentation](http://docs.octoprint.org/en/master/configuration/config_yaml.html#controls) for details on configuring controls. It is recommended to install the [Custom Control Editor](http://plugins.octoprint.org/plugins/customControl/) plugin to support this functionality.
+- **`/ctrl`** – Trigger the controls defined in OctoPrint. Only plain controls (without input or output) will be available. If a confirmation is defined for the control, it will be shown before execution. See the [OctoPrint documentation](http://docs.octoprint.org/en/master/configuration/config_yaml.html#controls) for details on configuring controls. You can also add custom controls from the web GUI using the [Custom Control Editor](http://plugins.octoprint.org/plugins/customControl/) plugin.
 
 - **`/dontshutup`** – The opposite of the `/shutup` command. Resumes notification messages from the bot after it had been muted.
 
-- **`/filament`** – Displays your filament spools along with their usage percentage. You can also change the active filament spool using this command. Requires the [Filament Manager Plugin](https://plugins.octoprint.org/plugins/filamentmanager/).
+- **`/filament`** – View and manage your filament spools. See the list of supported filament manager plugins [here](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#filament).
 
-- **`/files`** – Lists the files available for printing and allows file management (upload, copy, download, view details, etc.) through a button menu.
+- **`/files`** – Lists the files available for printing and allows file management (upload, copy, download, view details, etc.) through a button menu. Additional file details may be shown depending on which optional support plugins from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#file-information) are installed.
 
 - **`/gcode`** – Sends G-code to the printer. The G-code command must be separated from `/gcode` by an underscore, e.g. `/gcode_M117 HelloWorld`.
 
@@ -22,9 +22,9 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/home`** - Home the printer's print head.
 
-- **`/on`** – Turns on the printer power via the [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or the [OctoPrint-TuyaSmartplug plugin](https://plugins.octoprint.org/plugins/tuyasmartplug/).
+- **`/on`** – Turns on the printer power using a power management plugin from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#power).
 
-- **`/off`** – Turns off the printer power via the [PSU Control plugin](https://plugins.octoprint.org/plugins/psucontrol/) or the [OctoPrint-TuyaSmartplug plugin](https://plugins.octoprint.org/plugins/tuyasmartplug/).
+- **`/on`** – Turns off the printer power using a power management plugin from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#power).
 
 - **`/photo`** – Captures a photo from each configured webcam.
 
@@ -66,7 +66,7 @@ Below are the events for which you can receive notification messages:
 
 - **`MovieDone`** – Triggered when the timelapse movie is completed.
 
-- **`plugin_octolapse_movie_done`** – Triggered when the Octolapse plugin finishes rendering the movie.
+- **`plugin_octolapse_movie_done`** – Triggered when the [Octolapse plugin](https://plugins.octoprint.org/plugins/octolapse/) finishes rendering the movie.
 
 
 - **`plugin_pause_for_user_event_notify`** – Triggered when the printer requests user interaction, via 'echo:busy: paused for user' or '//action:paused' on the serial line.
