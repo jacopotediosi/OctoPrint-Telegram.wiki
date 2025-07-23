@@ -63,7 +63,7 @@ Both the plugin settings and the Setup Wizard include status badges to help you 
 
 ## Suggested OctoPrint plugins
 
-OctoPrint-Telegram integrates with several optional OctoPrint plugins to enable additional features and improve the overall experience.
+OctoPrint-Telegram can optionally integrate with several OctoPrint plugins. Installing them is not required but unlocks additional features and improves the overall user experience.
 
 ### Webcams
 - [MultiCam](https://plugins.octoprint.org/plugins/multicam/): allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
