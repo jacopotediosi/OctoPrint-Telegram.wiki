@@ -33,23 +33,33 @@ The username **must** end with `bot`. For privacy, it's recommended to choose a 
 
 # Additional requirements
 
-Some plugin features require additional dependencies to be installed separately. The **Setup Wizard** includes built-in checkers for some of these requirements, helping you verify if they are correctly installed.
+Some plugin features require additional dependencies to be installed separately.
 
-<img width="700" alt="Requirements checkers in Setup Wizard" src="https://github.com/user-attachments/assets/b2cd08dd-74e1-4fca-a1e0-8b77b1099bdb" />
+## Gifs generation
+The plugin can generate GIFs (i.e., short videos from the webcam) either when enabled for a specific notification message or in response to the `/gif` and `/supergif` commands.
 
-- **To enable GIF generation** (i.e., short videos from the webcam): you need to install the following system dependencies: `ffmpeg` and `cpulimit` (or `limitcpu`, depending on your distro). If you're running OctoPrint on a Raspberry Pi or any Debian-based OS, you can install them via SSH using:
+By default, gifs generation is globally disabled. To enable it, you must check the **Enable GIFs** option in the plugin settings.
 
-  ```bash
-  sudo apt install ffmpeg
-  sudo apt install cpulimit
-  # or, if cpulimit is unavailable:
-  sudo apt install limitcpu
-  ```
+Before doing so, you need to install the following system dependencies: `ffmpeg` and `cpulimit` (or `limitcpu`, depending on your distribution). If you're running OctoPrint on a Raspberry Pi or any Debian-based OS, you can install them via SSH with:
 
-If `cpulimit`/`limitcpu` are not available for your operating system (e.g., on Windows), you can disable their usage by checking the "Don't use cpulimit/limitcpu" option in the plugin settings after completing the setup wizard.
+```bash
+sudo apt install ffmpeg
+sudo apt install cpulimit
+# or, if cpulimit is unavailable:
+sudo apt install limitcpu
+```
 
-Please note that the FFmpeg path can be modified, after completing the setup wizard, in OctoPrint Settings → Webcam & Timelapse → Timelapse Recordings → Path to FFMPEG.
+If `cpulimit`/`limitcpu` are not available for your operating system (e.g., on Windows or Android), you can disable their usage by checking the "Don't use cpulimit/limitcpu" checkbox in the plugin settings.
 
+Please note that the FFmpeg path can be customized, after completing the setup wizard, in OctoPrint Settings → Webcam & Timelapse → Timelapse Recordings → Path to FFMPEG.
+
+The **Setup Wizard** includes built-in checkers for gifs generation requirements, helping you verify if they are correctly installed.
+
+Both the plugin settings and the Setup Wizard include status badges to help you verify whether the required tools for GIF generation are correctly installed on your system.
+
+| | |
+|--------------|--------------|
+| <img alt="Requirements badges in Setup Wizard" src="https://github.com/user-attachments/assets/b2cd08dd-74e1-4fca-a1e0-8b77b1099bdb" /> | <img alt="Requirements badges in plugin settings" src="https://github.com/user-attachments/assets/e29b9820-45d5-442a-b1d7-8729b84e3362" /> |
 
 # Configuration reminder
 
