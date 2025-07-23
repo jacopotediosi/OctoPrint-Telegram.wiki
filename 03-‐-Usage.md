@@ -16,7 +16,7 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/gcode`** – Sends G-code to the printer. The G-code command must be separated from `/gcode` by an underscore, e.g. `/gcode_M117 HelloWorld`.
 
-- **`/gif`** – Record a 5-second GIF for each configured webcam. Requires `cpulimit`/`limitcpu` and `ffmpeg` to be installed.
+- **`/gif`** – Record a 5-second GIF for each configured webcam. Please check [the requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#gifs-generation) to enable gifs generation.
 
 - **`/help`** - Show available commands.
 
@@ -36,7 +36,7 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/status`** – Receive a status message (printing, not printing, paused, etc.) with details about the current print and snapshots/videos from the webcams (if configured).
 
-- **`/supergif`** – Record a 10-second GIF for each configured webcam. Has the same requirements as `/gif`.
+- **`/supergif`** – Record a 10-second GIF for each configured webcam. Please check [the requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#gifs-generation) to enable gifs generation.
 
 - **`/sys`** - Execute OctoPrint system commands defined in *config.yaml*. If a confirmation is set for a system command, it will be requested before execution. See [OctoPrint documentation](http://docs.octoprint.org/en/master/configuration/config_yaml.html#system) for details on configuring system commands. Installation of the [System Command Editor plugin](http://plugins.octoprint.org/plugins/systemcommandeditor/) is recommended.
 
