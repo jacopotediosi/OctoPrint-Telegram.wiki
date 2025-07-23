@@ -33,9 +33,9 @@ The following points are numbered according to the labels in the screenshots:
 
 5. **Message on a loop**: when enabled, the plugin will continuously poll the printer to retrieve print status, even for jobs started from the SD card. Enable this if you primarily print from SD, but be aware that functionality may be limited and some features might not work correctly.
 
-6. **Gifs generation prerequisites**: these status badges indicate whether the required software for GIF creation is installed. If they appear red, the dependencies are missing. Follow the instructions in the [Additional Requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#additional-requirements) section to install them. Please note that the FFmpeg path can be modified in OctoPrint Settings → Webcam & Timelapse → Timelapse Recordings → Path to FFMPEG.
+6. **Gifs generation prerequisites**: these status badges indicate whether the required software for GIF creation is installed. If they appear red, the dependencies are missing. Follow the instructions in the [Additional Requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#gifs-generation) section to install them. Please note that the FFmpeg path can be modified in OctoPrint Settings → Webcam & Timelapse → Timelapse Recordings → Path to FFMPEG.
 
-7. **Enable GIFs**: check this box to enable GIF generation. GIFs are only generated for notification events where they are explicitly enabled in the [Notification messages](#notification-messages) tab — this setting acts as a global switch. Enable it only if your OctoPrint server is sufficiently powerful (e.g., a Raspberry Pi 4B+ is suitable), as GIF generation may impact performance on lower-end systems.
+7. **Enable GIFs**: check this box to enable gifs generation. Gifs are only generated for notification events where they are explicitly enabled in the [Notification messages](#notification-messages) tab — this setting acts as a global switch. Enable it only if your OctoPrint server is sufficiently powerful (e.g., a Raspberry Pi 4B+ is suitable), as gifs generation may impact performance on lower-end systems.
 
 8. **Pre / Post image actions**: here you can define actions (G-code or system commands) to be executed before and after capturing webcam snapshots. This is useful, for example, to run a script that turns on LEDs before taking a picture.
 
@@ -113,5 +113,5 @@ Each notification message includes a description of the condition that triggers 
 You can customize the message text using dynamic variables and emojis. The available options are shown in the pop-up dialogs opened by clicking the **Variables** and **Emojis** buttons.
 
 For each message, you can configure the following options using toggle switches:
-- **Send camera photos** and **Send camera gifs**: whether to attach snapshots and videos from all configured webcams.
+- **Send camera photos** and **Send camera gifs**: whether to attach snapshots and videos from all configured webcams. Please check the [requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#gifs-generation) to enable GIF generation.
 - **Send silently**: whether to send the message in silent mode (without triggering a notification sound).
