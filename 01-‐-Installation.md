@@ -74,7 +74,7 @@ Installing the following plugins enables additional template variables in notifi
 - [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` placeholders.
 
 ### File information
-Installing the following plugins enrich the `/files` command output with additional metadata:
+Installing the following plugins enrich the `/files` command output with additional details:
 - [Cost estimator](https://plugins.octoprint.org/plugins/cost/): displays estimated print cost within file details.
 
 ### Filament
