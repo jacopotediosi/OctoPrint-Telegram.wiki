@@ -61,6 +61,33 @@ Both the plugin settings and the Setup Wizard include status badges to help you 
 |--------------|--------------|
 | <img alt="Requirements badges in Setup Wizard" src="https://github.com/user-attachments/assets/b2cd08dd-74e1-4fca-a1e0-8b77b1099bdb" /> | <img alt="Requirements badges in plugin settings" src="https://github.com/user-attachments/assets/e29b9820-45d5-442a-b1d7-8729b84e3362" /> |
 
+## Suggested OctoPrint plugins
+
+OctoPrint-Telegram integrates with several optional OctoPrint plugins to enable additional features and improve the overall experience.
+
+### Webcams
+- [MultiCam](https://plugins.octoprint.org/plugins/multicam/): allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
+
+### Print information
+Installing the following plugins enables additional template variables in notification messages:
+- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` placeholders.
+
+### File information
+Installing the following plugins enrich the `/files` command output with additional metadata:
+- [Cost estimator](https://plugins.octoprint.org/plugins/cost/): displays estimated print cost within file details.
+
+### Filament
+Installing the following plugins allows you to view and manage filament spools via the `/filament` command:
+- [FilamentManager](https://plugins.octoprint.org/plugins/filamentmanager/)
+- [SpoolManager](https://plugins.octoprint.org/plugins/SpoolManager/)
+
+### Power
+Installing any of the following plugins enables control of your printer’s power using the `/on` and `/off` commands:
+- [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/)
+- [TasmotaMQTT](https://plugins.octoprint.org/plugins/tasmota_mqtt/)
+- [TPLinkSmartplug](https://plugins.octoprint.org/plugins/tplinksmartplug/)
+- [TuyaSmartplug](https://plugins.octoprint.org/plugins/tuyasmartplug/)
+
 # Configuration reminder
 
 You’ve completed the plugin installation! To start using it, make sure to configure the permissions for your user.
