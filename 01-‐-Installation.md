@@ -67,6 +67,7 @@ OctoPrint-Telegram integrates with several optional OctoPrint plugins to enable 
 
 ### Webcams
 - [MultiCam](https://plugins.octoprint.org/plugins/multicam/): allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
+- [Octolapse](https://plugins.octoprint.org/plugins/octolapse/): alternative to the bundled Timelapse plugin, allows receiving advanced timelapse videos as attachments in notification messages for the `MovieDone` event.
 
 ### Print information
 Installing the following plugins enables additional template variables in notification messages:
