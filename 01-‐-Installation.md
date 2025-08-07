@@ -83,7 +83,7 @@ Installing the following plugins allows you to view and manage filament spools v
 - [SpoolManager](https://plugins.octoprint.org/plugins/SpoolManager/)
 
 ### Power
-Installing any of the following plugins enables control of your printer’s power using the `/on` and `/off` commands:
+Installing any of the following plugins enables control of all connected power devices (printers, lights, heaters, etc.) via the `/power` command:
 - [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/)
 - [Tasmota](https://plugins.octoprint.org/plugins/tasmota/)
 - [TasmotaMQTT](https://plugins.octoprint.org/plugins/tasmota_mqtt/)
