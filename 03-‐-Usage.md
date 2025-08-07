@@ -22,11 +22,9 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/home`** - Home the printer's print head.
 
-- **`/on`** – Turns on the printer power using a power management plugin from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#power).
-
-- **`/on`** – Turns off the printer power using a power management plugin from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#power).
-
 - **`/photo`** – Captures a photo from each configured webcam.
+
+- **`/power`** – Controls connected power devices (printers, lights, heaters, etc.) using a power management plugin from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#power).
 
 - **`/print`** – Starts a print, allowing you to choose between the loaded file (e.g. the previous print) or browsing the complete list of available files.
 
