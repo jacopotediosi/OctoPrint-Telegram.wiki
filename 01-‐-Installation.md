@@ -84,8 +84,8 @@ Installing the following plugins allows you to view and manage filament spools v
 
 ### Power
 Installing any of the following plugins enables control of all connected power devices (printers, lights, heaters, etc.) via the `/power` command:
-- [Ikea Tradfri](https://plugins.octoprint.org/plugins/ikea_tradfri/)
 - [Domoticz](https://plugins.octoprint.org/plugins/domoticz/)
+- [Ikea Tradfri](https://plugins.octoprint.org/plugins/ikea_tradfri/)
 - [OrviboS20](https://plugins.octoprint.org/plugins/orvibos20/)
 - [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/)
 - [Tasmota](https://plugins.octoprint.org/plugins/tasmota/)
