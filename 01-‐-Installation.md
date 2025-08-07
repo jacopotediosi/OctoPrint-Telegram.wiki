@@ -89,6 +89,7 @@ Installing any of the following plugins enables control of all connected power d
 - [TasmotaMQTT](https://plugins.octoprint.org/plugins/tasmota_mqtt/)
 - [TPLinkSmartplug](https://plugins.octoprint.org/plugins/tplinksmartplug/)
 - [TuyaSmartplug](https://plugins.octoprint.org/plugins/tuyasmartplug/)
+- [WemoSwitch](https://plugins.octoprint.org/plugins/wemoswitch/)
 
 # Configuration reminder
 
