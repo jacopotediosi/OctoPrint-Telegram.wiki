@@ -66,6 +66,7 @@ Both the plugin settings and the Setup Wizard include status badges to help you 
 OctoPrint-Telegram can optionally integrate with several OctoPrint plugins. Installing them is not required but unlocks additional features and improves the overall user experience.
 
 ### Camera
+Installing the following plugins extends webcam and timelapse capabilities:
 - [MultiCam](https://plugins.octoprint.org/plugins/multicam/): allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
 - [Octolapse](https://plugins.octoprint.org/plugins/octolapse/): alternative to the bundled Timelapse plugin, allows receiving advanced timelapse videos as attachments in notification messages for the `MovieDone` event.
 
