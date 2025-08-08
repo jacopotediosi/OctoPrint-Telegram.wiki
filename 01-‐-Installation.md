@@ -65,19 +65,16 @@ Both the plugin settings and the Setup Wizard include status badges to help you 
 
 OctoPrint-Telegram can optionally integrate with several OctoPrint plugins. Installing them is not required but unlocks additional features and improves the overall user experience.
 
-### Media
+### Camera
 - [MultiCam](https://plugins.octoprint.org/plugins/multicam/): allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
 - [Octolapse](https://plugins.octoprint.org/plugins/octolapse/): alternative to the bundled Timelapse plugin, allows receiving advanced timelapse videos as attachments in notification messages for the `MovieDone` event.
 
-### Print information
-Installing the following plugins enables additional template variables in notification messages:
-- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` placeholders.
-
-### File information
-Installing the following plugins enrich the `/files` command output with additional details:
+### Metadata
+Installing the following plugins extracts and exposes additional print metadata, making it available both in notification message template variables and in the enhanced `/files` command output:
 - [Cost estimator](https://plugins.octoprint.org/plugins/cost/): displays estimated print cost within file details.
+- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` variables in notification messages.
 
-### Filament
+### Materials
 Installing the following plugins allows you to view and manage filament spools via the `/filament` command:
 - [FilamentManager](https://plugins.octoprint.org/plugins/filamentmanager/)
 - [SpoolManager](https://plugins.octoprint.org/plugins/SpoolManager/)
