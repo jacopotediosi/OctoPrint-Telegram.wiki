@@ -84,6 +84,7 @@ Installing the following plugins extracts and exposes additional print metadata,
 ### Power
 Installing any of the following plugins enables control of all connected power devices (printers, lights, heaters, etc.) via the `/power` command:
 - [Domoticz](https://plugins.octoprint.org/plugins/domoticz/)
+- [GPIO Control](https://plugins.octoprint.org/plugins/gpiocontrol/)
 - [Ikea Tradfri](https://plugins.octoprint.org/plugins/ikea_tradfri/)
 - [OrviboS20](https://plugins.octoprint.org/plugins/orvibos20/)
 - [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/)
