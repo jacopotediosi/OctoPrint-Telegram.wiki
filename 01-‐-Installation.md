@@ -87,6 +87,7 @@ Installing any of the following plugins enables control of all connected power d
 - [GPIO Control](https://plugins.octoprint.org/plugins/gpiocontrol/)
 - [Ikea Tradfri](https://plugins.octoprint.org/plugins/ikea_tradfri/)
 - [OctoLight](https://plugins.octoprint.org/plugins/octolight/)
+- [OctoLight Home Assistant](https://plugins.octoprint.org/plugins/octolightHA/)
 - [OctoRelay](https://plugins.octoprint.org/plugins/octorelay/)
 - [OrviboS20](https://plugins.octoprint.org/plugins/orvibos20/)
 - [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/)
