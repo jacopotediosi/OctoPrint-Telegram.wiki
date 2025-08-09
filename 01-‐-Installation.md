@@ -86,6 +86,7 @@ Installing any of the following plugins enables control of all connected power d
 - [Domoticz](https://plugins.octoprint.org/plugins/domoticz/)
 - [GPIO Control](https://plugins.octoprint.org/plugins/gpiocontrol/)
 - [Ikea Tradfri](https://plugins.octoprint.org/plugins/ikea_tradfri/)
+- [MyStromSwitch](https://plugins.octoprint.org/plugins/mystromswitch/)
 - [OctoHue](https://plugins.octoprint.org/plugins/octohue/)
 - [OctoLight](https://plugins.octoprint.org/plugins/octolight/)
 - [OctoLight Home Assistant](https://plugins.octoprint.org/plugins/octolightHA/)
