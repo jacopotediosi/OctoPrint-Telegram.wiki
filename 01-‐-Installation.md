@@ -97,6 +97,7 @@ Installing any of the following plugins enables control of all connected power d
 - [TuyaSmartplug](https://plugins.octoprint.org/plugins/tuyasmartplug/)
 - [USB Relay Control](https://plugins.octoprint.org/plugins/usbrelaycontrol/)
 - [WemoSwitch](https://plugins.octoprint.org/plugins/wemoswitch/)
+- [WLED Connection](https://plugins.octoprint.org/plugins/wled/)
 
 # Configuration reminder
 
