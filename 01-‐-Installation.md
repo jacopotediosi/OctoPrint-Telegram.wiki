@@ -86,6 +86,7 @@ Installing any of the following plugins enables control of all connected power d
 - [Domoticz](https://plugins.octoprint.org/plugins/domoticz/)
 - [GPIO Control](https://plugins.octoprint.org/plugins/gpiocontrol/)
 - [Ikea Tradfri](https://plugins.octoprint.org/plugins/ikea_tradfri/)
+- [OctoRelay](https://plugins.octoprint.org/plugins/octorelay/)
 - [OrviboS20](https://plugins.octoprint.org/plugins/orvibos20/)
 - [PSU Control](https://plugins.octoprint.org/plugins/psucontrol/)
 - [Tasmota](https://plugins.octoprint.org/plugins/tasmota/)
