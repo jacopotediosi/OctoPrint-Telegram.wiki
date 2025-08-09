@@ -98,6 +98,7 @@ Installing any of the following plugins enables control of all connected power d
 - [USB Relay Control](https://plugins.octoprint.org/plugins/usbrelaycontrol/)
 - [WemoSwitch](https://plugins.octoprint.org/plugins/wemoswitch/)
 - [WLED Connection](https://plugins.octoprint.org/plugins/wled/)
+- [WS281x LED Status](https://plugins.octoprint.org/plugins/ws281x_led_status/)
 
 # Configuration reminder
 
