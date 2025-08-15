@@ -81,6 +81,10 @@ Installing the following plugins extracts and exposes additional print metadata,
 - [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` variables in notification messages.
 - [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/): extracts embedded slicer thumbnails from G-code files and makes them available in start print notifications and file details.
 
+### Others
+Installing the following plugins adds specific additional features:
+- [Enclosure](https://plugins.octoprint.org/plugins/enclosure/)
+
 ### Power
 Installing any of the following plugins enables control of all connected power devices (printers, lights, heaters, etc.) via the `/power` command:
 - [Domoticz](https://plugins.octoprint.org/plugins/domoticz/)
