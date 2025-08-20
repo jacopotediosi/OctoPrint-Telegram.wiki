@@ -4,6 +4,8 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/abort`** - Abort current print (confirmation required).
 
+- **`/cancelobject`** - Cancel single objects during a print. Requires [Cancelobject](https://plugins.octoprint.org/plugins/cancelobject/) plugin.
+
 - **`/con`** – Connect/disconnect the printer. Through a button menu, you can choose between auto connect, using defaults to connect, or manual connect (selecting port/baudrate/printer profile). You can also change the connection defaults and enable/disable auto connect.
 
 - **`/ctrl`** – Trigger the controls defined in OctoPrint. Only plain controls (without input or output) will be available. If a confirmation is defined for the control, it will be shown before execution. See the [OctoPrint documentation](http://docs.octoprint.org/en/master/configuration/config_yaml.html#controls) for details on configuring controls. You can also add custom controls from the web GUI using the [Custom Control Editor](http://plugins.octoprint.org/plugins/customControl/) plugin.
