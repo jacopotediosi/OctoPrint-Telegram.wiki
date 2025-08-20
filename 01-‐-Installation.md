@@ -83,6 +83,7 @@ Installing the following plugins extracts and exposes additional print metadata,
 
 ### Others
 Installing the following plugins adds specific additional features:
+- [Cancelobject](https://plugins.octoprint.org/plugins/cancelobject/)
 - [Enclosure](https://plugins.octoprint.org/plugins/enclosure/)
 
 ### Power
