@@ -43,9 +43,12 @@ The following points are numbered according to the labels in the screenshots:
 
 This tab allows you to configure per-chat settings.
 
-<img width="700" alt="Chats tab" src="https://github.com/user-attachments/assets/00c4abd2-09cf-4325-8db0-734858b653fd" />
+<img width="700" alt="Chats tab" src="https://github.com/user-attachments/assets/d626c3d0-19c5-4750-b594-11a922246558" />
 
-Send a message to the bot in a private chat, or add it to a group. Then, click the **Refresh** button (label `1` in the screenshot above). A new row corresponding to the chat should appear in the "Known chats" table.
+By default, for security reasons, new chats enrollment is disabled.  
+Click the "Enable" button (label `1` in the screenshot above) to enable enrollment. Once clicked, the button will display a short countdown of a few minutes, after which enrollment will be automatically disabled again.  
+
+While enrollment is enabled, send a message to the bot in a private chat or add it to a group. The new chat will then appear in the "Known chats" table.
 
 Next, click the pencil icon (label `2` in the screenshot above) in the chat’s row to configure whether that chat is allowed to receive notifications and use commands.
 
