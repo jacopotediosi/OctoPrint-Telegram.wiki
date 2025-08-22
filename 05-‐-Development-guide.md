@@ -23,6 +23,8 @@ To publish a new release:
 
 # How to add commands and notifications
 
+**Each time you add a command or a notification, please remember to increment the settings version number in `get_settings_version`.**
+
 ## TMSG class
  Here you find the known notification messages and their handles.
  The only way to start a messageHandle should be via on_event() in __init__.py 
