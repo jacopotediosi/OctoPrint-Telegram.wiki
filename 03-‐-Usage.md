@@ -38,7 +38,7 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/supergif`** – Record a 10-second GIF for each configured webcam. Please check [the requirements](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#gifs-generation) to enable gifs generation.
 
-- **`/sys`** - Execute OctoPrint system commands defined in *config.yaml*. If a confirmation is set for a system command, it will be requested before execution. See [OctoPrint documentation](http://docs.octoprint.org/en/master/configuration/config_yaml.html#system) for details on configuring system commands. Installation of the [System Command Editor plugin](http://plugins.octoprint.org/plugins/systemcommandeditor/) is recommended.
+- **`/sys`** - Execute OctoPrint system commands defined in *config.yaml*. If a confirmation is set for a system command, it will be requested before execution. See [OctoPrint documentation](http://docs.octoprint.org/en/master/configuration/config_yaml.html#system) for details on configuring system commands. You can also add custom system commands from the web GUI using the [System Command Editor plugin](http://plugins.octoprint.org/plugins/systemcommandeditor/) plugin.
 
 - **`/togglepause`** - Pause or resume the current print.
 
