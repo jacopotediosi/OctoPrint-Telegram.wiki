@@ -26,10 +26,11 @@ To publish a new release:
 **Each time you add a command or a notification, please remember to increment the settings version number in `get_settings_version`.**
 
 ## TMSG class
- Here you find the known notification messages and their handles.
- The only way to start a messageHandle should be via on_event() in __init__.py 
- If you want to add/remove notifications read the following:
+Here you find the known notification messages and their handles.
 
+The only way to start a messageHandle should be via on_event() in __init__.py 
+
+If you want to add/remove notifications read the following:
 
  	telegramMsgDict {  }
 	
@@ -101,7 +102,7 @@ To publish a new release:
 
  	!!!!!!!!!!!!!!!!!!! IT IS IMPORTANT TO DO THIS !!!!!!!!!!!!!!!!!
  	If you add and or del one ore more notifications, you have to increment the settings
-	version counter in get_ettings_version() in __init__.py. This will start settings migration
+	version counter in get_settings_version() in __init__.py. This will start settings migration
 	to add/remove notification settings to/from users and updates message settings on next startup of octoprint.
  	!!!!!!!!!!!!!!!!!!! IT IS IMPORTANT TO DO THIS !!!!!!!!!!!!!!!!!
 
@@ -112,15 +113,19 @@ To publish a new release:
  		- add a handler bind to msgCmdDict in class TMSG
  		- add a handler method to the TMSG class
 
- 	To REMOVE a Notivication:
+ 	To REMOVE a Notification:
  		- do above in reverse
 
 	ON BOTH DO:
 	- increment plugin version
 
 ## TCMD class
- This class handles received commands/messages (commands in the following). commandDict{} holds the commands and their behavior.
- Each command has its own handler. If you want to add/del commands, read the following:
+
+This class handles received commands/messages (commands in the following). commandDict{} holds the commands and their behavior.
+
+Each command has its own handler.
+
+If you want to add/del commands, read the following:
 
 
  	commandDict{}
@@ -173,7 +178,7 @@ To publish a new release:
 
  	!!!!!!!!!!!!!!!!!!! IT IS IMPORTANT TO DO THIS !!!!!!!!!!!!!!!!!
  	If you add and or del one ore more commands, you have to increment the settings
-	version counter in get_ettings_version() in __init__.py.
+	version counter in get_settings_version() in __init__.py.
  	This will start settings migration to add/remove command settings to/from users.
  	!!!!!!!!!!!!!!!!!!! IT IS IMPORTANT TO DO THIS !!!!!!!!!!!!!!!!!
 
@@ -183,7 +188,7 @@ To publish a new release:
  		- add an command object to commandDict
  		- add a handler method to the TCMD class
 
- 	To REMOVE a Notivication:
+ 	To REMOVE a command:
  		- do above in reverse
 
  	ON BOTH DO:
