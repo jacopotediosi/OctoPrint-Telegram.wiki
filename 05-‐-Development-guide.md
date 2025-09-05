@@ -17,6 +17,6 @@ To publish a new release:
    - `z` = bugfix release
    - `y` = feature release
    - `x` = major/incompatible changes
-3. Commit this change to the `devel` branch.
+3. Commit these changes to the `devel` branch.
 4. Merge `devel` into `master`.
 5. Create and publish a GitHub release, using a tag that exactly matches the version number (e.g., `1.7.0`).
