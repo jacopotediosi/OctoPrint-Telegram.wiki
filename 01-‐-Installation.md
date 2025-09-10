@@ -73,6 +73,7 @@ Installing the following plugins extends webcam and timelapse capabilities:
 ### Materials
 Installing the following plugins allows you to view and manage filament spools via the `/filament` command:
 - [FilamentManager](https://plugins.octoprint.org/plugins/filamentmanager/)
+- [Spoolman](https://plugins.octoprint.org/plugins/Spoolman/)
 - [SpoolManager](https://plugins.octoprint.org/plugins/SpoolManager/)
 
 ### Metadata
