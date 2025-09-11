@@ -81,6 +81,7 @@ Installing the following plugins extracts and exposes additional print metadata,
 - [Cost estimator](https://plugins.octoprint.org/plugins/cost/): displays estimated print cost within file details.
 - [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` variables in notification messages.
 - [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/): extracts embedded slicer thumbnails from G-code files and makes them available in start print notifications and file details.
+- [SlicerSettingsParser](https://plugins.octoprint.org/plugins/SlicerSettingsParser/): Enriches the metadata retrievable through the `{metadata}` variable in notification messages.
 
 ### Others
 Installing the following plugins adds specific additional features:
