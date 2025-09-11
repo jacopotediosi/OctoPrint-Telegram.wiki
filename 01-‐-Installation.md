@@ -84,8 +84,9 @@ Installing the following plugins extracts and exposes additional print metadata,
 
 ### Others
 Installing the following plugins adds specific additional features:
-- [Cancelobject](https://plugins.octoprint.org/plugins/cancelobject/)
-- [Enclosure](https://plugins.octoprint.org/plugins/enclosure/)
+- [Cancelobject](https://plugins.octoprint.org/plugins/cancelobject/): Allows the user cancel single objects during a print via the `/cancelobject` command.
+- [Enclosure](https://plugins.octoprint.org/plugins/enclosure/): Allows adjusting the enclosure target temperature via the `/tune` command. Enables managing outputs via the `/power` command. Allows retrieving sensor temperatures through the `{enclosure}` variable in notification messages.
+- [Prusa MMU](https://plugins.octoprint.org/plugins/prusammu/): Allows receiving notifications about Prusa MMU status updates or errors. Enables retrieving Prusa MMU data through the `{prusammu}` variable in notification messages.
 
 ### Power
 Installing any of the following plugins enables control of all connected power devices (printers, lights, heaters, etc.) via the `/power` command:
