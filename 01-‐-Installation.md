@@ -79,7 +79,7 @@ Installing the following plugins allows you to view and manage filament spools v
 ### Metadata
 Installing the following plugins extracts and exposes additional print metadata, making it available both in notification message template variables and in the enhanced `/files` command output:
 - [Cost estimator](https://plugins.octoprint.org/plugins/cost/): Displays estimated print cost within file details.
-- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): Adds support for `{display_layer_progress}`, `{current_layer}`, `{total_layer}` and `{total_height}` variables in notification messages.
+- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): Adds support for `{display_layer_progress}`, `{current_layer}`, `{total_layer}`, `{total_height}`, `{fan_speed}`, and filament change variables in notification messages.
 - [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/): Extracts embedded slicer thumbnails from G-code files and makes them available in start print notifications and file details.
 - [SlicerSettingsParser](https://plugins.octoprint.org/plugins/SlicerSettingsParser/): Enriches the metadata retrievable through the `{metadata}` variable in notification messages.
 
