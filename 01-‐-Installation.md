@@ -67,8 +67,8 @@ OctoPrint-Telegram can optionally integrate with several OctoPrint plugins. Inst
 
 ### Camera
 Installing the following plugins extends webcam and timelapse capabilities:
-- [MultiCam](https://plugins.octoprint.org/plugins/multicam/): allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
-- [Octolapse](https://plugins.octoprint.org/plugins/octolapse/): alternative to the bundled Timelapse plugin, allows receiving advanced timelapse videos as attachments in notification messages for the `MovieDone` event.
+- [MultiCam](https://plugins.octoprint.org/plugins/multicam/): Allows notification messages and command responses (e.g., `/photo`, `/gif`, `/supergif`) to include snapshots and videos from multiple webcams, combined into a single album.
+- [Octolapse](https://plugins.octoprint.org/plugins/octolapse/): Alternative to the bundled Timelapse plugin, allows receiving advanced timelapse videos as attachments in notification messages for the `MovieDone` event.
 
 ### Materials
 Installing the following plugins allows you to view and manage filament spools via the `/filament` command:
@@ -78,9 +78,9 @@ Installing the following plugins allows you to view and manage filament spools v
 
 ### Metadata
 Installing the following plugins extracts and exposes additional print metadata, making it available both in notification message template variables and in the enhanced `/files` command output:
-- [Cost estimator](https://plugins.octoprint.org/plugins/cost/): displays estimated print cost within file details.
-- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): adds support for `{currentLayer}` and `{totalLayer}` variables in notification messages.
-- [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/): extracts embedded slicer thumbnails from G-code files and makes them available in start print notifications and file details.
+- [Cost estimator](https://plugins.octoprint.org/plugins/cost/): Displays estimated print cost within file details.
+- [DisplayLayerProgress](https://plugins.octoprint.org/plugins/DisplayLayerProgress/): Adds support for `{display_layer_progress}`, `{current_layer}`, `{total_layer}` and `{total_height}` variables in notification messages.
+- [Slicer Thumbnails](https://plugins.octoprint.org/plugins/prusaslicerthumbnails/): Extracts embedded slicer thumbnails from G-code files and makes them available in start print notifications and file details.
 - [SlicerSettingsParser](https://plugins.octoprint.org/plugins/SlicerSettingsParser/): Enriches the metadata retrievable through the `{metadata}` variable in notification messages.
 
 ### Others
