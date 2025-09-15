@@ -28,7 +28,7 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/power`** – Controls connected power devices (printers, lights, heaters, etc.) using a power management plugin from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#power).
 
-- **`/print`** – Starts a print, allowing you to choose between the loaded file (e.g. the previous print) or browsing the complete list of available files.
+- **`/print`** – Starts a print, allowing you to choose between the file already selected for printing (e.g. the previous print) or browsing the full list of available files.
 
 - **`/settings`** - Displays the current notification settings and allows you to change them.
 
