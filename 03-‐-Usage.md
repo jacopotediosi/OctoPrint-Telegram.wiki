@@ -14,7 +14,7 @@ Below are the commands that can be sent to the bot via Telegram:
 
 - **`/filament`** – View and manage your filament spools. See the list of supported filament manager plugins [here](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#filament).
 
-- **`/files`** – Lists the files available for printing and allows file management (upload, copy, download, view details, etc.) through a button menu. Additional file details may be shown depending on which optional support plugins from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#file-information) are installed.
+- **`/files`** – Browse and manage files and folders in storage via a button menu: copy, move, delete, download, view details for printable files, and slice models. Additional file details may be shown depending on which optional support plugins from [this list](https://github.com/jacopotediosi/OctoPrint-Telegram/wiki/01-%E2%80%90-Installation#metadata) are installed.
 
 - **`/gcode`** – Sends G-code to the printer. The G-code command must be separated from `/gcode` by an underscore, e.g. `/gcode_M117 HelloWorld`.
 
