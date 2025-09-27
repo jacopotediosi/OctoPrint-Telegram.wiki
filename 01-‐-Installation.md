@@ -110,6 +110,7 @@ Installing any of the following plugins enables control of all connected power d
 - [WemoSwitch](https://plugins.octoprint.org/plugins/wemoswitch/)
 - [WLED Connection](https://plugins.octoprint.org/plugins/wled/)
 - [WS281x LED Status](https://plugins.octoprint.org/plugins/ws281x_led_status/)
+- [Wyze](https://plugins.octoprint.org/plugins/wyze/)
 
 # Configuration reminder
 
